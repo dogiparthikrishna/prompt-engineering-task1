@@ -1,0 +1,58 @@
+# AI Website Copy Generator — Task 1
+
+**Business Name:** Sunrise Cafe
+
+---
+
+## Homepage Copy
+
+**Headline:**
+Fresh Coffee. Comfortable Space. ☕
+
+**About Section:**
+Sunrise Cafe is a local coffee shop serving freshly brewed beverages and homemade snacks. The cafe provides a calm environment for meetings, studying, and casual visits. Quality ingredients and quick service are the focus.
+
+**CTA:**
+Order Now | Visit Today | Book a Table 📍
+
+---
+
+## Services Page Copy
+
+**Dine-In**
+Comfortable seating with freshly prepared coffee and food. Suitable for meetings, studying, and casual visits.
+
+**Takeaway**
+Quick takeaway service for customers on the move. Order at the counter and collect instantly.
+
+**Catering**
+Coffee and snack catering for office meetings, birthdays, and small events. Custom packages available.
+
+---
+
+## CTA Lines
+
+* Order Your Coffee Now ☕
+* Visit Us Today 📍
+* Book a Table Online 🪑
+* Grab Your Takeaway 🚶‍♂️
+* Call Us for Catering 📞
+
+---
+
+## Prompts Used
+
+Prompt 1:
+Generate homepage copy for a local cafe including headline, about and CTA
+
+Prompt 2:
+Write services page content for a cafe including dine-in, takeaway, catering
+
+Prompt 3:
+Write strong CTA lines for a cafe website
+
+---
+
+## AI Generated Outputs
+
+All content above generated using AI prompt engineering.
